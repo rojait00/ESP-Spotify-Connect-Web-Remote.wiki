@@ -1,1 +1,5 @@
-Welcome to the ESP-Spotify-Connect-Web-Remote wiki!
+Please check out the "Fritzing"-folder. It contains the schematics.
+
+Independent:  
+
+Display: data on GPIO2 | clock on GPIO0
